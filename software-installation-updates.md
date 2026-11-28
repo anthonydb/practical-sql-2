@@ -7,6 +7,7 @@
 
 I keep a close watch on pgAdmin development. If you experience any issues with pgAdmin function or installation, either file a ticket in this repo or email me at `practicalsqlbook@gmail.com` for assistance.
 
+- **Windows installation**: As of PostgreSQL version 19 (released November 2026), the PostgreSQL installer by EDB has changed how it handles the pgAdmin installation. Formerly, pgAdmin was included as a component you could select via a checkbox. It's no longer listed; instead, later in the process the EDB installer asks whether you'd like to download and install the latest pgAdmin version. You can either say yes (the easiest path) or you can say no and separately download and install pgAdmin from its [Windows download page](https://www.pgadmin.org/download/pgadmin-4-windows/).
 
 #### Windows
 

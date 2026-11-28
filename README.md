@@ -7,9 +7,11 @@
 
 If you're reading the first edition of the book, published in 2018, please [use the code and data in the first edition repository](https://github.com/anthonydb/practical-sql/). If the cover of your copy does not say, "2nd Edition," then you're using the first edition. 
 
-## Important Updates to pgAdmin
+## Important Updates Regarding pgAdmin
 
 In the book, we write SQL queries and manage our PostgreSQL databases with [pgAdmin](https://pgadmin.org), a free and open source graphical user interface. pgAdmin is under continuous development, and its current interface may differ from the screenshots and instructions in the book. Please check [the book FAQ](https://github.com/anthonydb/practical-sql-2/blob/main/faq-updates-errata.md) for updates.
+
+**NOTE for Windows users**: As of PostgreSQL version 19 (released November 2026), the PostgreSQL installer by EDB has changed how it handles the pgAdmin installation. See the [the software updates page](https://github.com/anthonydb/practical-sql-2/blob/main/software-installation-updates.md) for further info.
 
 ## Who Is This Book For?
 

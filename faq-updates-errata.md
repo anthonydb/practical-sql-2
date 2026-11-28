@@ -32,6 +32,8 @@ Please see additional pgAdmin updates in the chapter sections below.
 
 * **Page 5: Windows Installation (Language Pack for Python and PostGIS)**
 
+> As of PostgreSQL version 19 (released November 2026), the PostgreSQL installer by EDB has changed how it handles the pgAdmin installation. See the [the software updates page](https://github.com/anthonydb/practical-sql-2/blob/main/software-installation-updates.md) for further info.
+
 > The EDB installer for Windows no longer includes the Language Pack. See [this issue](https://github.com/anthonydb/practical-sql-2/issues/32) for details on how to configure Python support.
 
 > The PostGIS installer for Windows now asks you to check off which components to install rather than providing individual Yes/No prompts. You can select all components including Create Spatial Database. (Applies to printings one through three of the book.)
